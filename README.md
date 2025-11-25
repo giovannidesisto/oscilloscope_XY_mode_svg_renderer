@@ -3,6 +3,8 @@
 This Python project allows you to render vector SVG images as continuous XY trajectories, 
 outputting them through your stereo audio channels. You can connect the output to an oscilloscope in XY mode to visualize your SVG artwork in real-time.
 
+
+![Simple output](image.png)
 ---
 
 ## Table of Contents
