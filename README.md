@@ -33,8 +33,9 @@ outputting them through your stereo audio channels. You can connect the output t
 
 The project requires Python 3 and the following packages:
 
-```bash pip install numpy sounddevice svgpathtools
-
+```bash
+pip install numpy sounddevice svgpathtools
+```
 
 
 
@@ -42,13 +43,16 @@ The project requires Python 3 and the following packages:
 
 Clone the repository:
 
-```git clone https://github.com/yourusername/xy-oscilloscope-renderer.git
-```cd xy-oscilloscope-renderer
-
+``` bash
+git clone https://github.com/yourusername/xy-oscilloscope-renderer.git
+cd xy-oscilloscope-renderer
+```
 ## Usage
 Run the script with your SVG file:
-```python3 osc_xy_svg.py your_image.svg
 
+```bash
+python3 osc_xy_svg.py your_image.svg
+```
 
 ## Preparing SVG Files
 
@@ -56,13 +60,18 @@ If your image is in PNG format, convert it to SVG on Linux using Potrace or Inks
 
 Using Potrace:
 1 Convert PNG to monochrome PBM:
-```mkbitmap input.png -o output.pbm
+```bash
+mkbitmap input.png -o output.pbm
+```
 2 Convert PBM to SVG:
-```potrace output.pbm -s -o output.svg
-
+```bash
+potrace output.pbm -s -o output.svg
+```
 
 Using Inkscape:
-```inkscape input.png --export-plain-svg=output.svg
+```bash
+inkscape input.png --export-plain-svg=output.svg
+```
 
 ## Configuration
 
@@ -79,7 +88,9 @@ frame_time – Duration per frame in seconds (default 0.01 s)
 Modify these variables at the top of the script to optimize your waveform rendering.
 
 ## Example
-```python3 osc_xy_svg.py sonic.svg
+```bash
+python3 osc_xy_svg.py sonic.svg
+```
 
 This will render the sonic.svg file as audio waveforms continuously. Connect to an XY oscilloscope to visualize.
 
